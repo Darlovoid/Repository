@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Факультет информационных технологий</title>
+  <desc id="desc">Изображение факультета для демонстрации CDN</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0ea5e9"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <circle cx="540" cy="66" r="34" fill="#fde68a"/>
+  <rect x="92" y="118" width="456" height="188" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="3"/>
+  <rect x="76" y="100" width="488" height="32" rx="8" fill="#1e293b"/>
+  <g fill="#38bdf8">
+    <rect x="120" y="154" width="58" height="44" rx="4"/>
+    <rect x="198" y="154" width="58" height="44" rx="4"/>
+    <rect x="276" y="154" width="58" height="44" rx="4"/>
+    <rect x="354" y="154" width="58" height="44" rx="4"/>
+    <rect x="432" y="154" width="58" height="44" rx="4"/>
+    <rect x="120" y="224" width="58" height="44" rx="4"/>
+    <rect x="198" y="224" width="58" height="44" rx="4"/>
+    <rect x="432" y="224" width="58" height="44" rx="4"/>
+  </g>
+  <rect x="276" y="224" width="136" height="82" rx="6" fill="#0f172a"/>
+  <rect x="292" y="240" width="104" height="8" rx="4" fill="#38bdf8"/>
+  <rect x="292" y="256" width="72" height="6" rx="3" fill="#64748b"/>
+  <text x="92" y="78" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">Факультет ИТ</text>
+  <text x="92" y="340" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="16">CDN asset · department-informatics.svg</text>
+</svg>
